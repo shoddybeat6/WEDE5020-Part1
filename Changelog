@@ -1,0 +1,50 @@
+Changelog
+
+All notable changes to the We Are Hope website are documented here.
+
+[v4] – 2026-10-29
+Added
+robots.txt allowing all crawlers and pointing to the sitemap.
+sitemap.xml listing the site’s pages on the Netlify domain.
+Changed
+Each page has a unique, location-focused <title> and meta description (for example, “Youth Development in Johannesburg” and “Johannesburg Community Projects Gallery”).
+The site name in the header is now a styled <p class="site-name"> instead of an <h1>, so each page has one proper <h1>.
+Page headings were restructured: the home hero is now <h1> (“Bringing Hope to Johannesburg Communities”), and the gallery title became <h1> (“Our Community Gallery”).
+Copy now refers to Johannesburg communities instead of South Africa in general.
+Gallery images have descriptive alt text instead of the generic “We Are Hope project”.
+CSS updated to match the new heading and .site-name structure, including the responsive rules.
+Fixed
+Image filenames now match their casing (Emergency.jpg, Community.jpg), which avoids broken images on case-sensitive hosting.
+Script path corrected from script.js to js/script.js.
+
+[v3] – 2026-10-29
+Added
+Full website source in a we_are_hope/ folder, replacing the zipped versions.
+Seven pages: Home, About Us, Projects, Volunteer, Donate, Gallery and Contact.
+css/style.css stylesheet.
+js/script.js with showFormResponse() and clearFormResponseOnEdit(), giving the contact, volunteer and donation forms on-page responses.
+images/ folder with the logo, hero, volunteer, donation, project, school, youth, clothing, gardening, emergency and community images.
+documents/proposal.docx.
+README.md covering the pages, features, project structure and a note that the forms are front-end demos only (no messages stored, no payments processed).
+
+[v2] – 2026-09-18
+Changed
+CSS update to make the site more interactive and visually polished:
+Hover effects on cards and navigation links
+Interactive buttons and active states
+Focus effects on form fields
+Rounded corners and shadows on cards
+Improved spacing, typography and gallery styling
+Responsive layouts for smaller screens
+Added
+README_UPDATED.md documenting the differences between v1 and v2.
+Device testing notes covering iPad Pro 13-inch, iPhone 16 Pro Max and Nest Hub Max.
+Known issues
+On iPhone 16 Pro Max, the navigation links are not centred correctly. This was logged for the next CSS update.
+Removed
+Duplicate we_are_hopev2.zip (re-uploaded as we_are_hopeV2.zip).
+
+[v1] – 2026-08-16
+Added
+Initial commit and first upload (we_are_hope.zip).
+Static site with titles, text, images, navigation and static information cards for the organisation and its projects.
